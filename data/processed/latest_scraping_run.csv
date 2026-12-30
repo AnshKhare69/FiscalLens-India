@@ -1,0 +1,9 @@
+state,financial_year,source_url,revenue_receipts,own_tax_revenue,own_non_tax_revenue,central_tax_share,central_grants,revenue_expenditure,capital_outlay,fiscal_deficit,gsdp,sgst_actual,sgst_budget
+Bihar,2024-25,https://prsindia.org/budgets/states/bihar-budget-analysis-2026-27,218658,53578,5781,129435,29863,219015,38527,41222,991997,29003,31565
+Gujarat,2024-25,https://prsindia.org/budgets/states/gujarat-budget-analysis-2026-27,218554,140778,18964,44686,14127,199611,65428,48965,2703518,65840,74597
+Karnataka,2024-25,https://prsindia.org/budgets/states/karnataka-budget-analysis-2026-27,258153,177447,16148,46933,17625,278987,57906,85029,2861929,77169,86475
+Kerala,2024-25,https://prsindia.org/budgets/states/kerala-budget-analysis-2026-27,124861,76642,16487,24772,6960,155921,15082,48248,1248533,32315,35875
+Maharashtra,2024-25,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2026-27,481906,344998,22284,81293,33331,511901,82773,124209,4622138,163151,155756
+Punjab,2024-25,https://prsindia.org/budgets/states/punjab-budget-analysis-2026-27,93207,53794,6277,23254,9882,125776,6876,39711,838637,23559,25750
+Tamil Nadu,2024-25,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2026-27,282829,180225,33603,52492,16509,328669,47108,100994,3115998,70887,73788
+Uttar Pradesh,2024-25,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2026-27,510213,212243,16785,230855,50330,450886,114001,62258,2978224,82872,114249

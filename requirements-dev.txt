@@ -1,0 +1,7 @@
+-r requirements.txt
+requests
+beautifulsoup4
+pymupdf
+openpyxl
+plotly
+tabulate

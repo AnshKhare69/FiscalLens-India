@@ -5,3 +5,27 @@ __pycache__/
 .env
 .DS_Store
 .streamlit/secrets.toml
+
+# Archived development versions
+archive/
+
+# Local development files
+*.pyc
+*.log
+.env.*
+.ipynb_checkpoints/
+
+# Downloaded source documents
+data/raw/
+
+# Temporary inspection reports
+data/inspection/
+reports/audit_*.csv
+
+# SQLite temporary files
+*.db-journal
+*.db-wal
+*.db-shm
+
+# macOS
+.DS_Store

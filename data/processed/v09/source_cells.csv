@@ -1,0 +1,466 @@
+state,financial_year,source_url,table,label,indicator,raw,column
+Uttar Pradesh,2020-21,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2022-23,2,Fiscal Deficit (E-R),fiscal_deficit,"54,622",2
+Uttar Pradesh,2020-21,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2022-23,4,Revenue Expenditure,revenue_expenditure,"2,98,543",2
+Uttar Pradesh,2020-21,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2022-23,4,Capital Outlay,capital_outlay,"52,237",2
+Uttar Pradesh,2020-21,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2022-23,7,State's Own Tax*,own_tax_revenue,"1,19,897",2
+Uttar Pradesh,2020-21,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2022-23,7,State's Own Non-Tax,own_non_tax_revenue,"11,846",2
+Uttar Pradesh,2020-21,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2022-23,7,Share in Central Taxes,central_tax_share,"1,06,687",2
+Uttar Pradesh,2020-21,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2022-23,7,Grants-in-aid from Centre*,central_grants,"57,746",2
+Uttar Pradesh,2020-21,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2022-23,7,Revenue Receipts,revenue_receipts,"2,96,176",2
+Uttar Pradesh,2020-21,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2022-23,9,State GST,sgst_actual,"42,860",2
+Uttar Pradesh,2020-21,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2022-23,12,1. Revenue Receipts (a+b+c+d),revenue_receipts,"2,96,176",3
+Uttar Pradesh,2020-21,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2022-23,12,a. Own Tax Revenue,own_tax_revenue,"1,19,897",3
+Uttar Pradesh,2020-21,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2022-23,12,b. Own Non-Tax Revenue,own_non_tax_revenue,"11,846",3
+Uttar Pradesh,2020-21,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2022-23,12,c. Share in central taxes,central_tax_share,"1,06,687",3
+Uttar Pradesh,2020-21,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2022-23,12,d. Grants-in-aid from the Centre,central_grants,"57,746",3
+Uttar Pradesh,2020-21,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2022-23,12,4. Revenue Expenditure,revenue_expenditure,"2,98,543",3
+Uttar Pradesh,2020-21,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2022-23,12,5. Capital Outlay,capital_outlay,"52,237",3
+Uttar Pradesh,2020-21,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2022-23,12,Fiscal Deficit,fiscal_deficit,"54,622",3
+Uttar Pradesh,2020-21,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2022-23,13,SGST,sgst_actual,"42,860",3
+Uttar Pradesh,2020-21,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2022-23,13,SGST,sgst_budget,"55,673",2
+Maharashtra,2020-21,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2022-23,2,Fiscal Deficit (E-R),fiscal_deficit,"71,558",2
+Maharashtra,2020-21,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2022-23,4,Revenue Expenditure,revenue_expenditure,"3,10,610",2
+Maharashtra,2020-21,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2022-23,4,Capital Outlay,capital_outlay,"29,687",2
+Maharashtra,2020-21,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2022-23,7,State's Own Tax,own_tax_revenue,"1,64,280",2
+Maharashtra,2020-21,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2022-23,7,State's Own Non-Tax,own_non_tax_revenue,"15,975",2
+Maharashtra,2020-21,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2022-23,7,Share in Central Taxes,central_tax_share,"36,479",2
+Maharashtra,2020-21,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2022-23,7,Grants-in-aid from Centre,central_grants,"52,733",2
+Maharashtra,2020-21,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2022-23,7,Revenue Receipts,revenue_receipts,"2,69,468",2
+Maharashtra,2020-21,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2022-23,9,State GST,sgst_actual,"69,949",2
+Maharashtra,2020-21,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2022-23,12,1.  Revenue Receipts (a+b+c+d),revenue_receipts,"2,69,468",3
+Maharashtra,2020-21,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2022-23,12,a.  Own Tax Revenue,own_tax_revenue,"1,64,280",3
+Maharashtra,2020-21,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2022-23,12,b.  Own Non-Tax Revenue,own_non_tax_revenue,"15,975",3
+Maharashtra,2020-21,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2022-23,12,c.  Share in central taxes,central_tax_share,"36,479",3
+Maharashtra,2020-21,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2022-23,12,d.  Grants-in-aid from the Centre,central_grants,"52,733",3
+Maharashtra,2020-21,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2022-23,12,4.  Revenue Expenditure,revenue_expenditure,"3,10,610",3
+Maharashtra,2020-21,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2022-23,12,5.  Capital Outlay,capital_outlay,"29,687",3
+Maharashtra,2020-21,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2022-23,12,Fiscal Deficit,fiscal_deficit,"71,558",3
+Maharashtra,2020-21,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2022-23,13,State GST,sgst_actual,"69,949",3
+Maharashtra,2020-21,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2022-23,13,State GST,sgst_budget,"1,07,146",2
+Gujarat,2020-21,https://prsindia.org/budgets/states/gujarat-budget-analysis-2022-23,2,Fiscal Deficit (E-R),fiscal_deficit,"40,438",2
+Gujarat,2020-21,https://prsindia.org/budgets/states/gujarat-budget-analysis-2022-23,4,Revenue Expenditure,revenue_expenditure,"1,50,704",2
+Gujarat,2020-21,https://prsindia.org/budgets/states/gujarat-budget-analysis-2022-23,4,Capital Outlay,capital_outlay,"26,780",2
+Gujarat,2020-21,https://prsindia.org/budgets/states/gujarat-budget-analysis-2022-23,7,State's Own Tax,own_tax_revenue,"70,266",2
+Gujarat,2020-21,https://prsindia.org/budgets/states/gujarat-budget-analysis-2022-23,7,State's Own Non-Tax,own_non_tax_revenue,"10,493",2
+Gujarat,2020-21,https://prsindia.org/budgets/states/gujarat-budget-analysis-2022-23,7,Share in Central Taxes,central_tax_share,"20,219",2
+Gujarat,2020-21,https://prsindia.org/budgets/states/gujarat-budget-analysis-2022-23,7,Grants from Centre,central_grants,"27,178",2
+Gujarat,2020-21,https://prsindia.org/budgets/states/gujarat-budget-analysis-2022-23,7,Revenue Receipts,revenue_receipts,"1,28,156",2
+Gujarat,2020-21,https://prsindia.org/budgets/states/gujarat-budget-analysis-2022-23,9,State GST,sgst_actual,"29,459",2
+Gujarat,2020-21,https://prsindia.org/budgets/states/gujarat-budget-analysis-2022-23,12,1. Revenue Receipts (a+b+c+d),revenue_receipts,"1,28,156",3
+Gujarat,2020-21,https://prsindia.org/budgets/states/gujarat-budget-analysis-2022-23,12,a. Own Tax Revenue,own_tax_revenue,"70,266",3
+Gujarat,2020-21,https://prsindia.org/budgets/states/gujarat-budget-analysis-2022-23,12,b. Own Non-Tax Revenue,own_non_tax_revenue,"10,493",3
+Gujarat,2020-21,https://prsindia.org/budgets/states/gujarat-budget-analysis-2022-23,12,c. Share in central taxes,central_tax_share,"20,219",3
+Gujarat,2020-21,https://prsindia.org/budgets/states/gujarat-budget-analysis-2022-23,12,d. Grants-in-aid from the Centre,central_grants,"27,178",3
+Gujarat,2020-21,https://prsindia.org/budgets/states/gujarat-budget-analysis-2022-23,12,4. Revenue Expenditure,revenue_expenditure,"1,50,704",3
+Gujarat,2020-21,https://prsindia.org/budgets/states/gujarat-budget-analysis-2022-23,12,5. Capital Outlay,capital_outlay,"26,780",3
+Gujarat,2020-21,https://prsindia.org/budgets/states/gujarat-budget-analysis-2022-23,12,Fiscal Deficit,fiscal_deficit,"40,438",3
+Gujarat,2020-21,https://prsindia.org/budgets/states/gujarat-budget-analysis-2022-23,13,SGST,sgst_actual,"29,459",3
+Gujarat,2020-21,https://prsindia.org/budgets/states/gujarat-budget-analysis-2022-23,13,SGST,sgst_budget,"55,560",2
+Karnataka,2020-21,https://prsindia.org/budgets/states/karnataka-budget-analysis-2022-23,2,Fiscal Deficit (E-R),fiscal_deficit,"67,098",2
+Karnataka,2020-21,https://prsindia.org/budgets/states/karnataka-budget-analysis-2022-23,4,Revenue Expenditure,revenue_expenditure,"1,76,054",2
+Karnataka,2020-21,https://prsindia.org/budgets/states/karnataka-budget-analysis-2022-23,4,Capital Outlay,capital_outlay,"45,406",2
+Karnataka,2020-21,https://prsindia.org/budgets/states/karnataka-budget-analysis-2022-23,7,State's Own Tax,own_tax_revenue,"97,053",2
+Karnataka,2020-21,https://prsindia.org/budgets/states/karnataka-budget-analysis-2022-23,7,State's Own Non-Tax,own_non_tax_revenue,"7,894",2
+Karnataka,2020-21,https://prsindia.org/budgets/states/karnataka-budget-analysis-2022-23,7,Share in Central Taxes,central_tax_share,"21,694",2
+Karnataka,2020-21,https://prsindia.org/budgets/states/karnataka-budget-analysis-2022-23,7,Grants-in-aid from Centre,central_grants,"30,076",2
+Karnataka,2020-21,https://prsindia.org/budgets/states/karnataka-budget-analysis-2022-23,7,Revenue Receipts,revenue_receipts,"1,56,716",2
+Karnataka,2020-21,https://prsindia.org/budgets/states/karnataka-budget-analysis-2022-23,9,State GST,sgst_actual,"37,711",2
+Karnataka,2020-21,https://prsindia.org/budgets/states/karnataka-budget-analysis-2022-23,12,1.  Revenue Receipts (a+b+c+d),revenue_receipts,"1,56,716",3
+Karnataka,2020-21,https://prsindia.org/budgets/states/karnataka-budget-analysis-2022-23,12,a.  Own Tax Revenue,own_tax_revenue,"97,053",3
+Karnataka,2020-21,https://prsindia.org/budgets/states/karnataka-budget-analysis-2022-23,12,b.  Own Non-Tax Revenue,own_non_tax_revenue,"7,894",3
+Karnataka,2020-21,https://prsindia.org/budgets/states/karnataka-budget-analysis-2022-23,12,c.  Share in central taxes,central_tax_share,"21,694",3
+Karnataka,2020-21,https://prsindia.org/budgets/states/karnataka-budget-analysis-2022-23,12,d.  Grants-in-aid from the Centre,central_grants,"30,076",3
+Karnataka,2020-21,https://prsindia.org/budgets/states/karnataka-budget-analysis-2022-23,12,4.  Revenue Expenditure,revenue_expenditure,"1,76,054",3
+Karnataka,2020-21,https://prsindia.org/budgets/states/karnataka-budget-analysis-2022-23,12,5.  Capital Outlay,capital_outlay,"45,406",3
+Karnataka,2020-21,https://prsindia.org/budgets/states/karnataka-budget-analysis-2022-23,12,Fiscal Deficit,fiscal_deficit,"67,098",3
+Karnataka,2020-21,https://prsindia.org/budgets/states/karnataka-budget-analysis-2022-23,13,SGST,sgst_actual,"37,711",3
+Karnataka,2020-21,https://prsindia.org/budgets/states/karnataka-budget-analysis-2022-23,13,SGST,sgst_budget,"47,319",2
+Tamil Nadu,2020-21,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2022-23,2,Fiscal Deficit (E-R)*,fiscal_deficit,"87,742",2
+Tamil Nadu,2020-21,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2022-23,4,Revenue Expenditure,revenue_expenditure,"2,36,402",2
+Tamil Nadu,2020-21,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2022-23,4,Capital Outlay,capital_outlay,"33,068",2
+Tamil Nadu,2020-21,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2022-23,7,State's Own Tax,own_tax_revenue,"1,06,153",2
+Tamil Nadu,2020-21,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2022-23,7,State's Own Non-Tax,own_non_tax_revenue,"10,422",2
+Tamil Nadu,2020-21,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2022-23,7,Share in Central Taxes,central_tax_share,"24,925",2
+Tamil Nadu,2020-21,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2022-23,7,Grants-in-aid from Centre,central_grants,"32,577",2
+Tamil Nadu,2020-21,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2022-23,7,Revenue Receipts,revenue_receipts,"1,74,076",2
+Tamil Nadu,2020-21,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2022-23,9,State GST,sgst_actual,"37,942",2
+Tamil Nadu,2020-21,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2022-23,13,1.  Revenue Receipts (a+b+c+d),revenue_receipts,"1,74,076",3
+Tamil Nadu,2020-21,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2022-23,13,a.  Own Tax Revenue,own_tax_revenue,"1,06,153",3
+Tamil Nadu,2020-21,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2022-23,13,b.  Own Non-Tax Revenue,own_non_tax_revenue,"10,422",3
+Tamil Nadu,2020-21,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2022-23,13,c.  Share in central taxes,central_tax_share,"24,925",3
+Tamil Nadu,2020-21,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2022-23,13,d.  Grants-in-aid from the Centre,central_grants,"32,577",3
+Tamil Nadu,2020-21,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2022-23,13,4.  Revenue Expenditure,revenue_expenditure,"2,36,402",3
+Tamil Nadu,2020-21,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2022-23,13,5.  Capital Outlay,capital_outlay,"33,068",3
+Tamil Nadu,2020-21,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2022-23,13,Fiscal Deficit,fiscal_deficit,"87,742",3
+Tamil Nadu,2020-21,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2022-23,14,SGST,sgst_actual,"37,942",3
+Tamil Nadu,2020-21,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2022-23,14,SGST,sgst_budget,"46,196",2
+Kerala,2020-21,https://prsindia.org/budgets/states/kerala-budget-analysis-2022-23,2,Fiscal Deficit (E-R),fiscal_deficit,"35,204",2
+Kerala,2020-21,https://prsindia.org/budgets/states/kerala-budget-analysis-2022-23,4,Revenue Expenditure,revenue_expenditure,"1,23,446",2
+Kerala,2020-21,https://prsindia.org/budgets/states/kerala-budget-analysis-2022-23,4,Capital Outlay,capital_outlay,"12,890",2
+Kerala,2020-21,https://prsindia.org/budgets/states/kerala-budget-analysis-2022-23,7,State's Own Tax,own_tax_revenue,"47,661",2
+Kerala,2020-21,https://prsindia.org/budgets/states/kerala-budget-analysis-2022-23,7,State's Own Non-Tax,own_non_tax_revenue,"7,327",2
+Kerala,2020-21,https://prsindia.org/budgets/states/kerala-budget-analysis-2022-23,7,Share in Central Taxes,central_tax_share,"11,560",2
+Kerala,2020-21,https://prsindia.org/budgets/states/kerala-budget-analysis-2022-23,7,Grants from Centre,central_grants,"36,834",2
+Kerala,2020-21,https://prsindia.org/budgets/states/kerala-budget-analysis-2022-23,7,Revenue Receipts,revenue_receipts,"1,03,383",2
+Kerala,2020-21,https://prsindia.org/budgets/states/kerala-budget-analysis-2022-23,9,State GST,sgst_actual,"20,028",2
+Kerala,2020-21,https://prsindia.org/budgets/states/kerala-budget-analysis-2022-23,12,1. Revenue Receipts (a+b+c+d),revenue_receipts,"1,03,383",3
+Kerala,2020-21,https://prsindia.org/budgets/states/kerala-budget-analysis-2022-23,12,a. Own Tax Revenue,own_tax_revenue,"47,661",3
+Kerala,2020-21,https://prsindia.org/budgets/states/kerala-budget-analysis-2022-23,12,b. Own Non-Tax Revenue,own_non_tax_revenue,"7,327",3
+Kerala,2020-21,https://prsindia.org/budgets/states/kerala-budget-analysis-2022-23,12,c. Share in central taxes,central_tax_share,"11,560",3
+Kerala,2020-21,https://prsindia.org/budgets/states/kerala-budget-analysis-2022-23,12,d. Grants-in-aid from the Centre,central_grants,"36,834",3
+Kerala,2020-21,https://prsindia.org/budgets/states/kerala-budget-analysis-2022-23,12,4. Revenue Expenditure,revenue_expenditure,"1,23,446",3
+Kerala,2020-21,https://prsindia.org/budgets/states/kerala-budget-analysis-2022-23,12,5. Capital Outlay,capital_outlay,"12,890",3
+Kerala,2020-21,https://prsindia.org/budgets/states/kerala-budget-analysis-2022-23,12,Fiscal Deficit,fiscal_deficit,"35,204",3
+Kerala,2020-21,https://prsindia.org/budgets/states/kerala-budget-analysis-2022-23,13,SGST,sgst_actual,"20,028",3
+Kerala,2020-21,https://prsindia.org/budgets/states/kerala-budget-analysis-2022-23,13,SGST,sgst_budget,"32,388",2
+Bihar,2020-21,https://prsindia.org/budgets/states/bihar-budget-analysis-2022-23,2,Fiscal Deficit (E-R),fiscal_deficit,"29,827",2
+Bihar,2020-21,https://prsindia.org/budgets/states/bihar-budget-analysis-2022-23,4,Revenue Expenditure,revenue_expenditure,"1,39,493",2
+Bihar,2020-21,https://prsindia.org/budgets/states/bihar-budget-analysis-2022-23,4,Capital Outlay,capital_outlay,"18,209",2
+Bihar,2020-21,https://prsindia.org/budgets/states/bihar-budget-analysis-2022-23,7,State's Own Tax,own_tax_revenue,"30,342",2
+Bihar,2020-21,https://prsindia.org/budgets/states/bihar-budget-analysis-2022-23,7,State's Own Non-Tax,own_non_tax_revenue,"6,201",2
+Bihar,2020-21,https://prsindia.org/budgets/states/bihar-budget-analysis-2022-23,7,Share in Central Taxes,central_tax_share,"59,861",2
+Bihar,2020-21,https://prsindia.org/budgets/states/bihar-budget-analysis-2022-23,7,Grants-in-aid from Centre,central_grants,"31,764",2
+Bihar,2020-21,https://prsindia.org/budgets/states/bihar-budget-analysis-2022-23,7,Revenue Receipts,revenue_receipts,"1,28,168",2
+Bihar,2020-21,https://prsindia.org/budgets/states/bihar-budget-analysis-2022-23,9,State GST,sgst_actual,"16,050",2
+Bihar,2020-21,https://prsindia.org/budgets/states/bihar-budget-analysis-2022-23,12,1.  Revenue Receipts (a+b+c+d),revenue_receipts,"1,28,168",3
+Bihar,2020-21,https://prsindia.org/budgets/states/bihar-budget-analysis-2022-23,12,a.  Own Tax Revenue,own_tax_revenue,"30,342",3
+Bihar,2020-21,https://prsindia.org/budgets/states/bihar-budget-analysis-2022-23,12,b.  Own Non-Tax Revenue,own_non_tax_revenue,"6,201",3
+Bihar,2020-21,https://prsindia.org/budgets/states/bihar-budget-analysis-2022-23,12,c.  Share in central taxes,central_tax_share,"59,861",3
+Bihar,2020-21,https://prsindia.org/budgets/states/bihar-budget-analysis-2022-23,12,d.  Grants-in-aid from the Centre,central_grants,"31,764",3
+Bihar,2020-21,https://prsindia.org/budgets/states/bihar-budget-analysis-2022-23,12,4.  Revenue Expenditure,revenue_expenditure,"1,39,493",3
+Bihar,2020-21,https://prsindia.org/budgets/states/bihar-budget-analysis-2022-23,12,5.  Capital Outlay,capital_outlay,"18,209",3
+Bihar,2020-21,https://prsindia.org/budgets/states/bihar-budget-analysis-2022-23,12,Fiscal Deficit,fiscal_deficit,"29,827",3
+Bihar,2020-21,https://prsindia.org/budgets/states/bihar-budget-analysis-2022-23,13,SGST,sgst_actual,"16,050",3
+Bihar,2020-21,https://prsindia.org/budgets/states/bihar-budget-analysis-2022-23,13,SGST,sgst_budget,"20,800",2
+Punjab,2020-21,https://prsindia.org/budgets/states/punjab-budget-analysis-2022-23,2,Fiscal Deficit (E-R),fiscal_deficit,"22,584",2
+Punjab,2020-21,https://prsindia.org/budgets/states/punjab-budget-analysis-2022-23,5,Revenue Expenditure,revenue_expenditure,"86,345",2
+Punjab,2020-21,https://prsindia.org/budgets/states/punjab-budget-analysis-2022-23,5,Capital Outlay,capital_outlay,"4,382",2
+Punjab,2020-21,https://prsindia.org/budgets/states/punjab-budget-analysis-2022-23,8,State's Own Tax,own_tax_revenue,"30,053",2
+Punjab,2020-21,https://prsindia.org/budgets/states/punjab-budget-analysis-2022-23,8,State's Own Non-Tax,own_non_tax_revenue,"4,152",2
+Punjab,2020-21,https://prsindia.org/budgets/states/punjab-budget-analysis-2022-23,8,Share in Central Taxes,central_tax_share,"10,638",2
+Punjab,2020-21,https://prsindia.org/budgets/states/punjab-budget-analysis-2022-23,8,Grants from Centre,central_grants,"24,205",2
+Punjab,2020-21,https://prsindia.org/budgets/states/punjab-budget-analysis-2022-23,8,Revenue Receipts,revenue_receipts,"69,048",2
+Punjab,2020-21,https://prsindia.org/budgets/states/punjab-budget-analysis-2022-23,10,State GST,sgst_actual,"11,819",2
+Punjab,2020-21,https://prsindia.org/budgets/states/punjab-budget-analysis-2022-23,13,1. Revenue Receipts (a+b+c+d),revenue_receipts,"69,048",3
+Punjab,2020-21,https://prsindia.org/budgets/states/punjab-budget-analysis-2022-23,13,a. Own Tax Revenue,own_tax_revenue,"30,053",3
+Punjab,2020-21,https://prsindia.org/budgets/states/punjab-budget-analysis-2022-23,13,b. Own Non-Tax Revenue,own_non_tax_revenue,"4,152",3
+Punjab,2020-21,https://prsindia.org/budgets/states/punjab-budget-analysis-2022-23,13,c. Share in central taxes,central_tax_share,"10,638",3
+Punjab,2020-21,https://prsindia.org/budgets/states/punjab-budget-analysis-2022-23,13,d. Grants-in-aid from the Centre,central_grants,"24,205",3
+Punjab,2020-21,https://prsindia.org/budgets/states/punjab-budget-analysis-2022-23,13,4. Revenue Expenditure,revenue_expenditure,"86,345",3
+Punjab,2020-21,https://prsindia.org/budgets/states/punjab-budget-analysis-2022-23,13,5. Capital Outlay,capital_outlay,"4,382",3
+Punjab,2020-21,https://prsindia.org/budgets/states/punjab-budget-analysis-2022-23,13,Fiscal Deficit,fiscal_deficit,"22,584",3
+Punjab,2020-21,https://prsindia.org/budgets/states/punjab-budget-analysis-2022-23,14,SGST,sgst_actual,"11,819",3
+Punjab,2020-21,https://prsindia.org/budgets/states/punjab-budget-analysis-2022-23,14,SGST,sgst_budget,"15,859",2
+Uttar Pradesh,2021-22,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2023-24,2,Fiscal Deficit (E-R),fiscal_deficit,"39,286",2
+Uttar Pradesh,2021-22,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2023-24,4,Revenue Expenditure,revenue_expenditure,"3,37,581",2
+Uttar Pradesh,2021-22,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2023-24,4,Capital Outlay,capital_outlay,"71,443",2
+Uttar Pradesh,2021-22,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2023-24,7,State's Own Tax*,own_tax_revenue,"1,47,356",2
+Uttar Pradesh,2021-22,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2023-24,7,State's Own Non-Tax,own_non_tax_revenue,"11,436",2
+Uttar Pradesh,2021-22,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2023-24,7,Share in Central Taxes,central_tax_share,"1,60,369",2
+Uttar Pradesh,2021-22,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2023-24,7,Grants-in-aid from Centre*,central_grants,"51,850",2
+Uttar Pradesh,2021-22,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2023-24,7,Revenue Receipts,revenue_receipts,"3,71,011",2
+Uttar Pradesh,2021-22,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2023-24,9,State GST,sgst_actual,"54,594",2
+Uttar Pradesh,2021-22,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2023-24,13,1. Revenue Receipts (a+b+c+d),revenue_receipts,"3,71,011",3
+Uttar Pradesh,2021-22,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2023-24,13,a. Own Tax Revenue,own_tax_revenue,"1,47,356",3
+Uttar Pradesh,2021-22,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2023-24,13,b. Own Non-Tax Revenue,own_non_tax_revenue,"11,436",3
+Uttar Pradesh,2021-22,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2023-24,13,c. Share in central taxes,central_tax_share,"1,60,369",3
+Uttar Pradesh,2021-22,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2023-24,13,d. Grants-in-aid from the Centre,central_grants,"51,850",3
+Uttar Pradesh,2021-22,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2023-24,13,4. Revenue Expenditure,revenue_expenditure,"3,37,581",3
+Uttar Pradesh,2021-22,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2023-24,13,5. Capital Outlay,capital_outlay,"71,443",3
+Uttar Pradesh,2021-22,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2023-24,13,Fiscal Deficit,fiscal_deficit,"39,286",3
+Uttar Pradesh,2021-22,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2023-24,14,State GST,sgst_actual,"54,594",3
+Uttar Pradesh,2021-22,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2023-24,14,State GST,sgst_budget,"64,475",2
+Maharashtra,2021-22,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2023-24,2,Fiscal Deficit (E-R),fiscal_deficit,"64,302",2
+Maharashtra,2021-22,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2023-24,4,Revenue Expenditure,revenue_expenditure,"3,49,686",2
+Maharashtra,2021-22,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2023-24,4,Capital Outlay,capital_outlay,"46,670",2
+Maharashtra,2021-22,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2023-24,7,State's Own Tax,own_tax_revenue,"2,20,982",2
+Maharashtra,2021-22,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2023-24,7,State's Own Non-Tax,own_non_tax_revenue,"19,307",2
+Maharashtra,2021-22,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2023-24,7,Share in Central Taxes,central_tax_share,"54,263",2
+Maharashtra,2021-22,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2023-24,7,Grants from Centre,central_grants,"38,760",2
+Maharashtra,2021-22,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2023-24,7,Revenue Receipts,revenue_receipts,"3,33,312",2
+Maharashtra,2021-22,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2023-24,9,State GST,sgst_actual,"97,305",2
+Maharashtra,2021-22,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2023-24,12,1. Revenue Receipts (a+b+c+d),revenue_receipts,"3,33,312",3
+Maharashtra,2021-22,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2023-24,12,a. Own Tax Revenue,own_tax_revenue,"2,20,982",3
+Maharashtra,2021-22,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2023-24,12,b. Own Non-Tax Revenue,own_non_tax_revenue,"19,307",3
+Maharashtra,2021-22,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2023-24,12,c. Share in central taxes,central_tax_share,"54,263",3
+Maharashtra,2021-22,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2023-24,12,d. Grants-in-aid from the Centre,central_grants,"38,760",3
+Maharashtra,2021-22,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2023-24,12,4. Revenue Expenditure,revenue_expenditure,"3,49,686",3
+Maharashtra,2021-22,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2023-24,12,5. Capital Outlay,capital_outlay,"46,670",3
+Maharashtra,2021-22,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2023-24,12,Fiscal Deficit,fiscal_deficit,"64,302",3
+Maharashtra,2021-22,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2023-24,13,State GST,sgst_actual,"97,305",3
+Maharashtra,2021-22,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2023-24,13,State GST,sgst_budget,"1,17,807",2
+Gujarat,2021-22,https://prsindia.org/budgets/states/gujarat-budget-analysis-2023-24,2,Fiscal Deficit (E-R),fiscal_deficit,"22,692",2
+Gujarat,2021-22,https://prsindia.org/budgets/states/gujarat-budget-analysis-2023-24,4,Revenue Expenditure,revenue_expenditure,"1,60,421",2
+Gujarat,2021-22,https://prsindia.org/budgets/states/gujarat-budget-analysis-2023-24,4,Capital Outlay,capital_outlay,"28,185",2
+Gujarat,2021-22,https://prsindia.org/budgets/states/gujarat-budget-analysis-2023-24,7,State's Own Tax,own_tax_revenue,"97,678",2
+Gujarat,2021-22,https://prsindia.org/budgets/states/gujarat-budget-analysis-2023-24,7,State's Own Non-Tax,own_non_tax_revenue,"14,018",2
+Gujarat,2021-22,https://prsindia.org/budgets/states/gujarat-budget-analysis-2023-24,7,Share in Central Taxes,central_tax_share,"31,106",2
+Gujarat,2021-22,https://prsindia.org/budgets/states/gujarat-budget-analysis-2023-24,7,Grants-in-aid from Centre,central_grants,"24,028",2
+Gujarat,2021-22,https://prsindia.org/budgets/states/gujarat-budget-analysis-2023-24,7,Revenue Receipts,revenue_receipts,"1,66,830",2
+Gujarat,2021-22,https://prsindia.org/budgets/states/gujarat-budget-analysis-2023-24,9,State GST,sgst_actual,"43,487",2
+Gujarat,2021-22,https://prsindia.org/budgets/states/gujarat-budget-analysis-2023-24,12,1.  Revenue Receipts (a+b+c+d),revenue_receipts,"1,66,830",3
+Gujarat,2021-22,https://prsindia.org/budgets/states/gujarat-budget-analysis-2023-24,12,a.  Own Tax Revenue,own_tax_revenue,"97,678",3
+Gujarat,2021-22,https://prsindia.org/budgets/states/gujarat-budget-analysis-2023-24,12,b.  Own Non-Tax Revenue,own_non_tax_revenue,"14,018",3
+Gujarat,2021-22,https://prsindia.org/budgets/states/gujarat-budget-analysis-2023-24,12,c.  Share in central taxes,central_tax_share,"31,106",3
+Gujarat,2021-22,https://prsindia.org/budgets/states/gujarat-budget-analysis-2023-24,12,d.  Grants-in-aid from the Centre,central_grants,"24,028",3
+Gujarat,2021-22,https://prsindia.org/budgets/states/gujarat-budget-analysis-2023-24,12,4.  Revenue Expenditure,revenue_expenditure,"1,60,421",3
+Gujarat,2021-22,https://prsindia.org/budgets/states/gujarat-budget-analysis-2023-24,12,5.  Capital Outlay,capital_outlay,"28,185",3
+Gujarat,2021-22,https://prsindia.org/budgets/states/gujarat-budget-analysis-2023-24,12,Fiscal Deficit,fiscal_deficit,"22,692",3
+Gujarat,2021-22,https://prsindia.org/budgets/states/gujarat-budget-analysis-2023-24,13,State GST,sgst_actual,"43,487",3
+Gujarat,2021-22,https://prsindia.org/budgets/states/gujarat-budget-analysis-2023-24,13,State GST,sgst_budget,"36,617",2
+Karnataka,2021-22,https://prsindia.org/budgets/states/karnataka-budget-analysis-2023-24,2,Fiscal Deficit (E-R),fiscal_deficit,"65,617",2
+Karnataka,2021-22,https://prsindia.org/budgets/states/karnataka-budget-analysis-2023-24,4,Revenue Expenditure,revenue_expenditure,"2,09,428",2
+Karnataka,2021-22,https://prsindia.org/budgets/states/karnataka-budget-analysis-2023-24,4,Capital Outlay,capital_outlay,"47,874",2
+Karnataka,2021-22,https://prsindia.org/budgets/states/karnataka-budget-analysis-2023-24,7,State's Own Tax,own_tax_revenue,"1,20,739",2
+Karnataka,2021-22,https://prsindia.org/budgets/states/karnataka-budget-analysis-2023-24,7,State's Own Non-Tax,own_non_tax_revenue,"11,777",2
+Karnataka,2021-22,https://prsindia.org/budgets/states/karnataka-budget-analysis-2023-24,7,Share in Central Taxes,central_tax_share,"33,284",2
+Karnataka,2021-22,https://prsindia.org/budgets/states/karnataka-budget-analysis-2023-24,7,Grants-in-aid from Centre,central_grants,"29,962",2
+Karnataka,2021-22,https://prsindia.org/budgets/states/karnataka-budget-analysis-2023-24,7,Revenue Receipts,revenue_receipts,"1,95,762",2
+Karnataka,2021-22,https://prsindia.org/budgets/states/karnataka-budget-analysis-2023-24,8,State GST,sgst_actual,"49,929",2
+Karnataka,2021-22,https://prsindia.org/budgets/states/karnataka-budget-analysis-2023-24,12,1.  Revenue Receipts (a+b+c+d),revenue_receipts,"1,95,762",3
+Karnataka,2021-22,https://prsindia.org/budgets/states/karnataka-budget-analysis-2023-24,12,a.  Own Tax Revenue,own_tax_revenue,"1,20,739",3
+Karnataka,2021-22,https://prsindia.org/budgets/states/karnataka-budget-analysis-2023-24,12,b.  Own Non-Tax Revenue,own_non_tax_revenue,"11,777",3
+Karnataka,2021-22,https://prsindia.org/budgets/states/karnataka-budget-analysis-2023-24,12,c.  Share in central taxes,central_tax_share,"33,284",3
+Karnataka,2021-22,https://prsindia.org/budgets/states/karnataka-budget-analysis-2023-24,12,d.  Grants-in-aid from the Centre,central_grants,"29,962",3
+Karnataka,2021-22,https://prsindia.org/budgets/states/karnataka-budget-analysis-2023-24,12,4.  Revenue Expenditure,revenue_expenditure,"2,09,428",3
+Karnataka,2021-22,https://prsindia.org/budgets/states/karnataka-budget-analysis-2023-24,12,5.  Capital Outlay,capital_outlay,"47,874",3
+Karnataka,2021-22,https://prsindia.org/budgets/states/karnataka-budget-analysis-2023-24,12,Fiscal Deficit,fiscal_deficit,"65,617",3
+Karnataka,2021-22,https://prsindia.org/budgets/states/karnataka-budget-analysis-2023-24,13,State GST,sgst_actual,"49,929",3
+Karnataka,2021-22,https://prsindia.org/budgets/states/karnataka-budget-analysis-2023-24,13,State GST,sgst_budget,"45,947",2
+Tamil Nadu,2021-22,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2023-24,2,Fiscal Deficit (E-R)*,fiscal_deficit,"73,739",2
+Tamil Nadu,2021-22,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2023-24,4,Revenue Expenditure,revenue_expenditure,"2,54,030",2
+Tamil Nadu,2021-22,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2023-24,4,Capital Outlay,capital_outlay,"37,011",2
+Tamil Nadu,2021-22,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2023-24,7,State's Own Tax,own_tax_revenue,"1,22,866",2
+Tamil Nadu,2021-22,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2023-24,7,State's Own Non-Tax,own_non_tax_revenue,"12,117",2
+Tamil Nadu,2021-22,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2023-24,7,Share in Central Taxes,central_tax_share,"37,459",2
+Tamil Nadu,2021-22,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2023-24,7,Grants-in-aid from Centre,central_grants,"35,051",2
+Tamil Nadu,2021-22,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2023-24,7,Revenue Receipts,revenue_receipts,"2,07,492",2
+Tamil Nadu,2021-22,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2023-24,8,State GST,sgst_actual,"45,276",2
+Tamil Nadu,2021-22,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2023-24,12,1.  Revenue Receipts (a+b+c+d),revenue_receipts,"2,07,492",3
+Tamil Nadu,2021-22,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2023-24,12,a.  Own Tax Revenue,own_tax_revenue,"1,22,866",3
+Tamil Nadu,2021-22,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2023-24,12,b.  Own Non-Tax Revenue,own_non_tax_revenue,"12,117",3
+Tamil Nadu,2021-22,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2023-24,12,c.  Share in central taxes,central_tax_share,"37,459",3
+Tamil Nadu,2021-22,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2023-24,12,d.  Grants-in-aid from the Centre,central_grants,"35,051",3
+Tamil Nadu,2021-22,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2023-24,12,4.  Revenue Expenditure,revenue_expenditure,"2,54,030",3
+Tamil Nadu,2021-22,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2023-24,12,5.  Capital Outlay,capital_outlay,"37,011",3
+Tamil Nadu,2021-22,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2023-24,12,Fiscal Deficit*,fiscal_deficit,"73,739",3
+Tamil Nadu,2021-22,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2023-24,13,State GST,sgst_actual,"45,276",3
+Tamil Nadu,2021-22,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2023-24,13,State GST,sgst_budget,"42,300",2
+Kerala,2021-22,https://prsindia.org/budgets/states/kerala-budget-analysis-2023-24,2,Fiscal Deficit (E-R),fiscal_deficit,"46,046",2
+Kerala,2021-22,https://prsindia.org/budgets/states/kerala-budget-analysis-2023-24,4,Revenue Expenditure,revenue_expenditure,"1,46,180",2
+Kerala,2021-22,https://prsindia.org/budgets/states/kerala-budget-analysis-2023-24,4,Capital Outlay,capital_outlay,"14,192",2
+Kerala,2021-22,https://prsindia.org/budgets/states/kerala-budget-analysis-2023-24,7,State's Own Tax,own_tax_revenue,"58,341",2
+Kerala,2021-22,https://prsindia.org/budgets/states/kerala-budget-analysis-2023-24,7,State's Own Non-Tax,own_non_tax_revenue,"10,463",2
+Kerala,2021-22,https://prsindia.org/budgets/states/kerala-budget-analysis-2023-24,7,Share in Central Taxes,central_tax_share,"17,820",2
+Kerala,2021-22,https://prsindia.org/budgets/states/kerala-budget-analysis-2023-24,7,Grants-in-aid from Centre,central_grants,"30,017",2
+Kerala,2021-22,https://prsindia.org/budgets/states/kerala-budget-analysis-2023-24,7,Revenue Receipts,revenue_receipts,"1,16,640",2
+Kerala,2021-22,https://prsindia.org/budgets/states/kerala-budget-analysis-2023-24,9,State GST,sgst_actual,"24,170",2
+Kerala,2021-22,https://prsindia.org/budgets/states/kerala-budget-analysis-2023-24,13,1.  Revenue Receipts (a+b+c+d),revenue_receipts,"1,16,640",3
+Kerala,2021-22,https://prsindia.org/budgets/states/kerala-budget-analysis-2023-24,13,a.  Own Tax Revenue,own_tax_revenue,"58,341",3
+Kerala,2021-22,https://prsindia.org/budgets/states/kerala-budget-analysis-2023-24,13,b.  Own Non-Tax Revenue,own_non_tax_revenue,"10,463",3
+Kerala,2021-22,https://prsindia.org/budgets/states/kerala-budget-analysis-2023-24,13,c.  Share in central taxes,central_tax_share,"17,820",3
+Kerala,2021-22,https://prsindia.org/budgets/states/kerala-budget-analysis-2023-24,13,d.  Grants-in-aid from the Centre,central_grants,"30,017",3
+Kerala,2021-22,https://prsindia.org/budgets/states/kerala-budget-analysis-2023-24,13,4.  Revenue Expenditure,revenue_expenditure,"1,46,180",3
+Kerala,2021-22,https://prsindia.org/budgets/states/kerala-budget-analysis-2023-24,13,5.  Capital Outlay,capital_outlay,"14,192",3
+Kerala,2021-22,https://prsindia.org/budgets/states/kerala-budget-analysis-2023-24,13,Fiscal Deficit,fiscal_deficit,"46,046",3
+Kerala,2021-22,https://prsindia.org/budgets/states/kerala-budget-analysis-2023-24,14,State GST,sgst_actual,"24,170",3
+Kerala,2021-22,https://prsindia.org/budgets/states/kerala-budget-analysis-2023-24,14,State GST,sgst_budget,"36,922",2
+Bihar,2021-22,https://prsindia.org/budgets/states/bihar-budget-analysis-2023-24,3,Fiscal Deficit (E-R),fiscal_deficit,"25,551",2
+Bihar,2021-22,https://prsindia.org/budgets/states/bihar-budget-analysis-2023-24,4,Revenue Expenditure,revenue_expenditure,"1,59,220",2
+Bihar,2021-22,https://prsindia.org/budgets/states/bihar-budget-analysis-2023-24,4,Capital Outlay,capital_outlay,"23,678",2
+Bihar,2021-22,https://prsindia.org/budgets/states/bihar-budget-analysis-2023-24,7,State's Own Tax,own_tax_revenue,"34,855",2
+Bihar,2021-22,https://prsindia.org/budgets/states/bihar-budget-analysis-2023-24,7,State's Own Non-Tax,own_non_tax_revenue,"3,984",2
+Bihar,2021-22,https://prsindia.org/budgets/states/bihar-budget-analysis-2023-24,7,Share in Central Taxes,central_tax_share,"91,353",2
+Bihar,2021-22,https://prsindia.org/budgets/states/bihar-budget-analysis-2023-24,7,Grants-in-aid from Centre,central_grants,"28,606",2
+Bihar,2021-22,https://prsindia.org/budgets/states/bihar-budget-analysis-2023-24,7,Revenue Receipts,revenue_receipts,"1,58,797",2
+Bihar,2021-22,https://prsindia.org/budgets/states/bihar-budget-analysis-2023-24,9,State GST,sgst_actual,"19,264",2
+Bihar,2021-22,https://prsindia.org/budgets/states/bihar-budget-analysis-2023-24,13,1.  Revenue Receipts (a+b+c+d),revenue_receipts,"1,58,797",3
+Bihar,2021-22,https://prsindia.org/budgets/states/bihar-budget-analysis-2023-24,13,a.  Own Tax Revenue,own_tax_revenue,"34,855",3
+Bihar,2021-22,https://prsindia.org/budgets/states/bihar-budget-analysis-2023-24,13,b.  Own Non-Tax Revenue,own_non_tax_revenue,"3,984",3
+Bihar,2021-22,https://prsindia.org/budgets/states/bihar-budget-analysis-2023-24,13,c.  Share in central taxes,central_tax_share,"91,353",3
+Bihar,2021-22,https://prsindia.org/budgets/states/bihar-budget-analysis-2023-24,13,d.  Grants-in-aid from the Centre,central_grants,"28,606",3
+Bihar,2021-22,https://prsindia.org/budgets/states/bihar-budget-analysis-2023-24,13,4.  Revenue Expenditure,revenue_expenditure,"1,59,220",3
+Bihar,2021-22,https://prsindia.org/budgets/states/bihar-budget-analysis-2023-24,13,5.  Capital Outlay,capital_outlay,"23,678",3
+Bihar,2021-22,https://prsindia.org/budgets/states/bihar-budget-analysis-2023-24,13,Fiscal Deficit,fiscal_deficit,"25,551",3
+Bihar,2021-22,https://prsindia.org/budgets/states/bihar-budget-analysis-2023-24,14,State GST,sgst_actual,"19,264",3
+Bihar,2021-22,https://prsindia.org/budgets/states/bihar-budget-analysis-2023-24,14,State GST,sgst_budget,"20,621",2
+Punjab,2021-22,https://prsindia.org/budgets/states/punjab-budget-analysis-2023-24,2,Fiscal Deficit (E-R),fiscal_deficit,"27,847",2
+Punjab,2021-22,https://prsindia.org/budgets/states/punjab-budget-analysis-2023-24,5,Revenue Expenditure,revenue_expenditure,"96,637",2
+Punjab,2021-22,https://prsindia.org/budgets/states/punjab-budget-analysis-2023-24,5,Capital Outlay,capital_outlay,"8,010",2
+Punjab,2021-22,https://prsindia.org/budgets/states/punjab-budget-analysis-2023-24,8,State's Own Tax,own_tax_revenue,"37,327",2
+Punjab,2021-22,https://prsindia.org/budgets/states/punjab-budget-analysis-2023-24,8,State's Own Non-Tax,own_non_tax_revenue,"4,784",2
+Punjab,2021-22,https://prsindia.org/budgets/states/punjab-budget-analysis-2023-24,8,Share in Central Taxes,central_tax_share,"15,289",2
+Punjab,2021-22,https://prsindia.org/budgets/states/punjab-budget-analysis-2023-24,8,Grants from Centre,central_grants,"20,769",2
+Punjab,2021-22,https://prsindia.org/budgets/states/punjab-budget-analysis-2023-24,8,Revenue Receipts,revenue_receipts,"78,168",2
+Punjab,2021-22,https://prsindia.org/budgets/states/punjab-budget-analysis-2023-24,10,State GST,sgst_actual,"15,542",2
+Punjab,2021-22,https://prsindia.org/budgets/states/punjab-budget-analysis-2023-24,13,1. Revenue Receipts (a+b+c+d),revenue_receipts,"78,168",3
+Punjab,2021-22,https://prsindia.org/budgets/states/punjab-budget-analysis-2023-24,13,a. Own Tax Revenue,own_tax_revenue,"37,327",3
+Punjab,2021-22,https://prsindia.org/budgets/states/punjab-budget-analysis-2023-24,13,b. Own Non-Tax Revenue,own_non_tax_revenue,"4,784",3
+Punjab,2021-22,https://prsindia.org/budgets/states/punjab-budget-analysis-2023-24,13,c. Share in central taxes,central_tax_share,"15,289",3
+Punjab,2021-22,https://prsindia.org/budgets/states/punjab-budget-analysis-2023-24,13,d. Grants-in-aid from the Centre,central_grants,"20,769",3
+Punjab,2021-22,https://prsindia.org/budgets/states/punjab-budget-analysis-2023-24,13,4. Revenue Expenditure,revenue_expenditure,"96,637",3
+Punjab,2021-22,https://prsindia.org/budgets/states/punjab-budget-analysis-2023-24,13,5. Capital Outlay,capital_outlay,"8,010",3
+Punjab,2021-22,https://prsindia.org/budgets/states/punjab-budget-analysis-2023-24,13,Fiscal Deficit,fiscal_deficit,"27,847",3
+Punjab,2021-22,https://prsindia.org/budgets/states/punjab-budget-analysis-2023-24,14,State GST,sgst_actual,"15,542",3
+Punjab,2021-22,https://prsindia.org/budgets/states/punjab-budget-analysis-2023-24,14,State GST,sgst_budget,"16,000",2
+Uttar Pradesh,2022-23,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2024-25,2,Fiscal Deficit (E-R),fiscal_deficit,"64,636",2
+Uttar Pradesh,2022-23,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2024-25,2,GSDP,gsdp,"22,57,575",2
+Uttar Pradesh,2022-23,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2024-25,4,Revenue Expenditure,revenue_expenditure,"3,79,978",2
+Uttar Pradesh,2022-23,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2024-25,4,Capital Outlay,capital_outlay,"93,028",2
+Uttar Pradesh,2022-23,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2024-25,7,State's Own Tax,own_tax_revenue,"1,74,087",2
+Uttar Pradesh,2022-23,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2024-25,7,State's Own Non-Tax,own_non_tax_revenue,"13,489",2
+Uttar Pradesh,2022-23,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2024-25,7,Share in Central Taxes,central_tax_share,"1,69,745",2
+Uttar Pradesh,2022-23,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2024-25,7,Grants-in-aid from Centre,central_grants,"59,920",2
+Uttar Pradesh,2022-23,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2024-25,7,Revenue Receipts,revenue_receipts,"4,17,241",2
+Uttar Pradesh,2022-23,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2024-25,8,State GST,sgst_actual,"64,141",2
+Uttar Pradesh,2022-23,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2024-25,12,1. Revenue Receipts (a+b+c+d),revenue_receipts,"4,17,241",3
+Uttar Pradesh,2022-23,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2024-25,12,a. Own Tax Revenue,own_tax_revenue,"1,74,087",3
+Uttar Pradesh,2022-23,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2024-25,12,b. Own Non-Tax Revenue,own_non_tax_revenue,"13,489",3
+Uttar Pradesh,2022-23,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2024-25,12,c. Share in central taxes,central_tax_share,"1,69,745",3
+Uttar Pradesh,2022-23,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2024-25,12,d. Grants-in-aid from the Centre,central_grants,"59,920",3
+Uttar Pradesh,2022-23,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2024-25,12,4. Revenue Expenditure,revenue_expenditure,"3,79,978",3
+Uttar Pradesh,2022-23,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2024-25,12,5. Capital Outlay,capital_outlay,"93,028",3
+Uttar Pradesh,2022-23,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2024-25,12,Fiscal Deficit,fiscal_deficit,"64,636",3
+Uttar Pradesh,2022-23,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2024-25,13,State GST,sgst_actual,"64,141",3
+Uttar Pradesh,2022-23,https://prsindia.org/budgets/states/uttar-pradesh-budget-analysis-2024-25,13,State GST,sgst_budget,"77,653",2
+Maharashtra,2022-23,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2024-25,2,Fiscal Deficit (E-R),fiscal_deficit,"67,602",2
+Maharashtra,2022-23,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2024-25,2,GSDP,gsdp,"36,45,884",2
+Maharashtra,2022-23,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2024-25,3,Revenue Expenditure,revenue_expenditure,"4,07,614",2
+Maharashtra,2022-23,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2024-25,3,Capital Outlay,capital_outlay,"61,644",2
+Maharashtra,2022-23,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2024-25,6,State's Own Tax,own_tax_revenue,"2,77,486",2
+Maharashtra,2022-23,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2024-25,6,State's Own Non-Tax,own_non_tax_revenue,"16,776",2
+Maharashtra,2022-23,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2024-25,6,Share in Central Taxes,central_tax_share,"60,002",2
+Maharashtra,2022-23,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2024-25,6,Grants-in-aid from Centre,central_grants,"51,414",2
+Maharashtra,2022-23,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2024-25,6,Revenue Receipts,revenue_receipts,"4,05,678",2
+Maharashtra,2022-23,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2024-25,8,State GST,sgst_actual,"1,21,256",2
+Maharashtra,2022-23,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2024-25,12,1. Revenue Receipts (a+b+c+d),revenue_receipts,"4,05,678",3
+Maharashtra,2022-23,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2024-25,12,a. Own Tax Revenue,own_tax_revenue,"2,77,486",3
+Maharashtra,2022-23,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2024-25,12,b. Own Non-Tax Revenue,own_non_tax_revenue,"16,776",3
+Maharashtra,2022-23,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2024-25,12,c. Share in central taxes,central_tax_share,"60,002",3
+Maharashtra,2022-23,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2024-25,12,d. Grants-in-aid from the Centre,central_grants,"51,414",3
+Maharashtra,2022-23,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2024-25,12,4. Revenue Expenditure,revenue_expenditure,"4,07,614",3
+Maharashtra,2022-23,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2024-25,12,5. Capital Outlay,capital_outlay,"61,644",3
+Maharashtra,2022-23,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2024-25,12,Fiscal Deficit,fiscal_deficit,"67,602",3
+Maharashtra,2022-23,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2024-25,13,State GST,sgst_actual,"1,21,256",3
+Maharashtra,2022-23,https://prsindia.org/budgets/states/maharashtra-budget-analysis-2024-25,13,State GST,sgst_budget,"1,19,900",2
+Gujarat,2022-23,https://prsindia.org/budgets/states/gujarat-budget-analysis-2024-25,2,Fiscal Deficit (E-R),fiscal_deficit,"16,845",2
+Gujarat,2022-23,https://prsindia.org/budgets/states/gujarat-budget-analysis-2024-25,2,GSDP,gsdp,"22,30,609",2
+Gujarat,2022-23,https://prsindia.org/budgets/states/gujarat-budget-analysis-2024-25,4,Revenue Expenditure,revenue_expenditure,"1,79,543",2
+Gujarat,2022-23,https://prsindia.org/budgets/states/gujarat-budget-analysis-2024-25,4,Capital Outlay,capital_outlay,"35,499",2
+Gujarat,2022-23,https://prsindia.org/budgets/states/gujarat-budget-analysis-2024-25,7,State's Own Tax,own_tax_revenue,"1,24,810",2
+Gujarat,2022-23,https://prsindia.org/budgets/states/gujarat-budget-analysis-2024-25,7,State's Own Non-Tax,own_non_tax_revenue,"18,434",2
+Gujarat,2022-23,https://prsindia.org/budgets/states/gujarat-budget-analysis-2024-25,7,Share in Central Taxes,central_tax_share,"33,034",2
+Gujarat,2022-23,https://prsindia.org/budgets/states/gujarat-budget-analysis-2024-25,7,Grants-in-aid from Centre,central_grants,"23,131",2
+Gujarat,2022-23,https://prsindia.org/budgets/states/gujarat-budget-analysis-2024-25,7,Revenue Receipts,revenue_receipts,"1,99,408",2
+Gujarat,2022-23,https://prsindia.org/budgets/states/gujarat-budget-analysis-2024-25,9,State GST,sgst_actual,"52,154",2
+Gujarat,2022-23,https://prsindia.org/budgets/states/gujarat-budget-analysis-2024-25,12,1. Revenue Receipts (a+b+c+d),revenue_receipts,"1,99,408",3
+Gujarat,2022-23,https://prsindia.org/budgets/states/gujarat-budget-analysis-2024-25,12,a. Own Tax Revenue,own_tax_revenue,"1,24,810",3
+Gujarat,2022-23,https://prsindia.org/budgets/states/gujarat-budget-analysis-2024-25,12,b. Own Non-Tax Revenue,own_non_tax_revenue,"18,434",3
+Gujarat,2022-23,https://prsindia.org/budgets/states/gujarat-budget-analysis-2024-25,12,c. Share in central taxes,central_tax_share,"33,034",3
+Gujarat,2022-23,https://prsindia.org/budgets/states/gujarat-budget-analysis-2024-25,12,d. Grants-in-aid from the Centre,central_grants,"23,131",3
+Gujarat,2022-23,https://prsindia.org/budgets/states/gujarat-budget-analysis-2024-25,12,4. Revenue Expenditure,revenue_expenditure,"1,79,543",3
+Gujarat,2022-23,https://prsindia.org/budgets/states/gujarat-budget-analysis-2024-25,12,5. Capital Outlay,capital_outlay,"35,499",3
+Gujarat,2022-23,https://prsindia.org/budgets/states/gujarat-budget-analysis-2024-25,12,Fiscal Deficit,fiscal_deficit,"16,845",3
+Gujarat,2022-23,https://prsindia.org/budgets/states/gujarat-budget-analysis-2024-25,13,State GST,sgst_actual,"52,154",3
+Gujarat,2022-23,https://prsindia.org/budgets/states/gujarat-budget-analysis-2024-25,13,State GST,sgst_budget,"52,692",2
+Karnataka,2022-23,https://prsindia.org/budgets/states/karnataka-budget-analysis-2024-25,2,Fiscal Deficit (E-R),fiscal_deficit,"46,622",2
+Karnataka,2022-23,https://prsindia.org/budgets/states/karnataka-budget-analysis-2024-25,2,GSDP,gsdp,"21,81,217",2
+Karnataka,2022-23,https://prsindia.org/budgets/states/karnataka-budget-analysis-2024-25,4,Revenue Expenditure,revenue_expenditure,"2,15,584",2
+Karnataka,2022-23,https://prsindia.org/budgets/states/karnataka-budget-analysis-2024-25,4,Capital Outlay,capital_outlay,"57,348",2
+Karnataka,2022-23,https://prsindia.org/budgets/states/karnataka-budget-analysis-2024-25,7,State's Own Tax,own_tax_revenue,"1,43,702",2
+Karnataka,2022-23,https://prsindia.org/budgets/states/karnataka-budget-analysis-2024-25,7,State's Own Non-Tax,own_non_tax_revenue,"13,914",2
+Karnataka,2022-23,https://prsindia.org/budgets/states/karnataka-budget-analysis-2024-25,7,Share in Central Taxes,central_tax_share,"34,596",2
+Karnataka,2022-23,https://prsindia.org/budgets/states/karnataka-budget-analysis-2024-25,7,Grants-in-aid from Centre,central_grants,"36,867",2
+Karnataka,2022-23,https://prsindia.org/budgets/states/karnataka-budget-analysis-2024-25,7,Revenue Receipts,revenue_receipts,"2,29,080",2
+Karnataka,2022-23,https://prsindia.org/budgets/states/karnataka-budget-analysis-2024-25,9,State GST,sgst_actual,"61,403",2
+Karnataka,2022-23,https://prsindia.org/budgets/states/karnataka-budget-analysis-2024-25,13,1. Revenue Receipts (a+b+c+d),revenue_receipts,"2,29,080",3
+Karnataka,2022-23,https://prsindia.org/budgets/states/karnataka-budget-analysis-2024-25,13,a. Own Tax Revenue,own_tax_revenue,"1,43,702",3
+Karnataka,2022-23,https://prsindia.org/budgets/states/karnataka-budget-analysis-2024-25,13,b. Own Non-Tax Revenue,own_non_tax_revenue,"13,914",3
+Karnataka,2022-23,https://prsindia.org/budgets/states/karnataka-budget-analysis-2024-25,13,c. Share in central taxes,central_tax_share,"34,596",3
+Karnataka,2022-23,https://prsindia.org/budgets/states/karnataka-budget-analysis-2024-25,13,d. Grants-in-aid from the Centre,central_grants,"36,867",3
+Karnataka,2022-23,https://prsindia.org/budgets/states/karnataka-budget-analysis-2024-25,13,4. Revenue Expenditure,revenue_expenditure,"2,15,584",3
+Karnataka,2022-23,https://prsindia.org/budgets/states/karnataka-budget-analysis-2024-25,13,5. Capital Outlay,capital_outlay,"57,348",3
+Karnataka,2022-23,https://prsindia.org/budgets/states/karnataka-budget-analysis-2024-25,13,Fiscal Deficit,fiscal_deficit,"46,622",3
+Karnataka,2022-23,https://prsindia.org/budgets/states/karnataka-budget-analysis-2024-25,14,State GST,sgst_actual,"61,403",3
+Karnataka,2022-23,https://prsindia.org/budgets/states/karnataka-budget-analysis-2024-25,14,State GST,sgst_budget,"53,220",2
+Tamil Nadu,2022-23,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2024-25,2,Fiscal Deficit (E-R),fiscal_deficit,"81,886",2
+Tamil Nadu,2022-23,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2024-25,2,GSDP,gsdp,"23,64,514",2
+Tamil Nadu,2022-23,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2024-25,4,Revenue Expenditure,revenue_expenditure,"2,79,964",2
+Tamil Nadu,2022-23,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2024-25,4,Capital Outlay,capital_outlay,"39,530",2
+Tamil Nadu,2022-23,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2024-25,7,State's Own Tax,own_tax_revenue,"1,50,223",2
+Tamil Nadu,2022-23,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2024-25,7,State's Own Non-Tax,own_non_tax_revenue,"17,061",2
+Tamil Nadu,2022-23,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2024-25,7,Share in Central Taxes,central_tax_share,"38,731",2
+Tamil Nadu,2022-23,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2024-25,7,Grants-in-aid from Centre,central_grants,"37,734",2
+Tamil Nadu,2022-23,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2024-25,7,Revenue Receipts,revenue_receipts,"2,43,749",2
+Tamil Nadu,2022-23,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2024-25,8,State GST,sgst_actual,"53,823",2
+Tamil Nadu,2022-23,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2024-25,11,1. Revenue Receipts (a+b+c+d),revenue_receipts,"2,43,749",3
+Tamil Nadu,2022-23,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2024-25,11,a. Own Tax Revenue,own_tax_revenue,"1,50,223",3
+Tamil Nadu,2022-23,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2024-25,11,b. Own Non-Tax Revenue,own_non_tax_revenue,"17,061",3
+Tamil Nadu,2022-23,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2024-25,11,c. Share in central taxes,central_tax_share,"38,731",3
+Tamil Nadu,2022-23,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2024-25,11,d. Grants-in-aid from the Centre,central_grants,"37,734",3
+Tamil Nadu,2022-23,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2024-25,11,4. Revenue Expenditure,revenue_expenditure,"2,79,964",3
+Tamil Nadu,2022-23,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2024-25,11,5. Capital Outlay,capital_outlay,"39,530",3
+Tamil Nadu,2022-23,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2024-25,11,Fiscal Deficit,fiscal_deficit,"81,886",3
+Tamil Nadu,2022-23,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2024-25,12,State GST,sgst_actual,"53,823",3
+Tamil Nadu,2022-23,https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2024-25,12,State GST,sgst_budget,"49,565",2
+Kerala,2022-23,https://prsindia.org/budgets/states/kerala-budget-analysis-2024-25,2,Fiscal Deficit (E-R),fiscal_deficit,"25,555",2
+Kerala,2022-23,https://prsindia.org/budgets/states/kerala-budget-analysis-2024-25,2,GSDP,gsdp,"10,46,188",2
+Kerala,2022-23,https://prsindia.org/budgets/states/kerala-budget-analysis-2024-25,4,Revenue Expenditure,revenue_expenditure,"1,41,951",2
+Kerala,2022-23,https://prsindia.org/budgets/states/kerala-budget-analysis-2024-25,4,Capital Outlay,capital_outlay,"13,997",2
+Kerala,2022-23,https://prsindia.org/budgets/states/kerala-budget-analysis-2024-25,7,State's Own Tax,own_tax_revenue,"71,968",2
+Kerala,2022-23,https://prsindia.org/budgets/states/kerala-budget-analysis-2024-25,7,State's Own Non-Tax,own_non_tax_revenue,"15,118",2
+Kerala,2022-23,https://prsindia.org/budgets/states/kerala-budget-analysis-2024-25,7,Share in Central Taxes,central_tax_share,"18,261",2
+Kerala,2022-23,https://prsindia.org/budgets/states/kerala-budget-analysis-2024-25,7,Grants-in-aid from Centre,central_grants,"27,378",2
+Kerala,2022-23,https://prsindia.org/budgets/states/kerala-budget-analysis-2024-25,7,Revenue Receipts,revenue_receipts,"1,32,725",2
+Kerala,2022-23,https://prsindia.org/budgets/states/kerala-budget-analysis-2024-25,9,State GST,sgst_actual,"29,513",2
+Kerala,2022-23,https://prsindia.org/budgets/states/kerala-budget-analysis-2024-25,13,1. Revenue Receipts (a+b+c+d),revenue_receipts,"1,32,725",3
+Kerala,2022-23,https://prsindia.org/budgets/states/kerala-budget-analysis-2024-25,13,a. Own Tax Revenue,own_tax_revenue,"71,968",3
+Kerala,2022-23,https://prsindia.org/budgets/states/kerala-budget-analysis-2024-25,13,b. Own Non-Tax Revenue,own_non_tax_revenue,"15,118",3
+Kerala,2022-23,https://prsindia.org/budgets/states/kerala-budget-analysis-2024-25,13,c. Share in central taxes,central_tax_share,"18,261",3
+Kerala,2022-23,https://prsindia.org/budgets/states/kerala-budget-analysis-2024-25,13,d. Grants-in-aid from the Centre,central_grants,"27,378",3
+Kerala,2022-23,https://prsindia.org/budgets/states/kerala-budget-analysis-2024-25,13,4. Revenue Expenditure,revenue_expenditure,"1,41,951",3
+Kerala,2022-23,https://prsindia.org/budgets/states/kerala-budget-analysis-2024-25,13,5. Capital Outlay,capital_outlay,"13,997",3
+Kerala,2022-23,https://prsindia.org/budgets/states/kerala-budget-analysis-2024-25,13,Fiscal Deficit,fiscal_deficit,"25,555",3
+Kerala,2022-23,https://prsindia.org/budgets/states/kerala-budget-analysis-2024-25,14,State GST,sgst_actual,"29,513",3
+Kerala,2022-23,https://prsindia.org/budgets/states/kerala-budget-analysis-2024-25,14,State GST,sgst_budget,"36,818",2
+Bihar,2022-23,https://prsindia.org/budgets/states/bihar-budget-analysis-2024-25,3,Fiscal Deficit (E-R),fiscal_deficit,"44,823",2
+Bihar,2022-23,https://prsindia.org/budgets/states/bihar-budget-analysis-2024-25,3,GSDP,gsdp,"7,51,396",2
+Bihar,2022-23,https://prsindia.org/budgets/states/bihar-budget-analysis-2024-25,4,Revenue Expenditure,revenue_expenditure,"1,83,976",2
+Bihar,2022-23,https://prsindia.org/budgets/states/bihar-budget-analysis-2024-25,4,Capital Outlay,capital_outlay,"31,520",2
+Bihar,2022-23,https://prsindia.org/budgets/states/bihar-budget-analysis-2024-25,7,State's Own Tax,own_tax_revenue,"44,018",2
+Bihar,2022-23,https://prsindia.org/budgets/states/bihar-budget-analysis-2024-25,7,State's Own Non-Tax,own_non_tax_revenue,"4,135",2
+Bihar,2022-23,https://prsindia.org/budgets/states/bihar-budget-analysis-2024-25,7,Share in Central Taxes,central_tax_share,"95,510",2
+Bihar,2022-23,https://prsindia.org/budgets/states/bihar-budget-analysis-2024-25,7,Grants-in-aid from Centre,central_grants,"29,026",2
+Bihar,2022-23,https://prsindia.org/budgets/states/bihar-budget-analysis-2024-25,7,Revenue Receipts,revenue_receipts,"1,72,688",2
+Bihar,2022-23,https://prsindia.org/budgets/states/bihar-budget-analysis-2024-25,9,State GST,sgst_actual,"23,243",2
+Bihar,2022-23,https://prsindia.org/budgets/states/bihar-budget-analysis-2024-25,13,1. Revenue Receipts (a+b+c+d),revenue_receipts,"1,72,688",3
+Bihar,2022-23,https://prsindia.org/budgets/states/bihar-budget-analysis-2024-25,13,a. Own Tax Revenue,own_tax_revenue,"44,018",3
+Bihar,2022-23,https://prsindia.org/budgets/states/bihar-budget-analysis-2024-25,13,b. Own Non-Tax Revenue,own_non_tax_revenue,"4,135",3
+Bihar,2022-23,https://prsindia.org/budgets/states/bihar-budget-analysis-2024-25,13,c. Share in central taxes,central_tax_share,"95,510",3
+Bihar,2022-23,https://prsindia.org/budgets/states/bihar-budget-analysis-2024-25,13,d. Grants-in-aid from the Centre,central_grants,"29,026",3
+Bihar,2022-23,https://prsindia.org/budgets/states/bihar-budget-analysis-2024-25,13,4. Revenue Expenditure,revenue_expenditure,"1,83,976",3
+Bihar,2022-23,https://prsindia.org/budgets/states/bihar-budget-analysis-2024-25,13,5. Capital Outlay,capital_outlay,"31,520",3
+Bihar,2022-23,https://prsindia.org/budgets/states/bihar-budget-analysis-2024-25,13,Fiscal Deficit,fiscal_deficit,"44,823",3
+Bihar,2022-23,https://prsindia.org/budgets/states/bihar-budget-analysis-2024-25,14,State GST,sgst_actual,"23,243",3
+Bihar,2022-23,https://prsindia.org/budgets/states/bihar-budget-analysis-2024-25,14,State GST,sgst_budget,"24,721",2
+Punjab,2022-23,https://prsindia.org/budgets/states/punjab-budget-analysis-2024-25,2,Fiscal Deficit (E-R),fiscal_deficit,"33,930",2
+Punjab,2022-23,https://prsindia.org/budgets/states/punjab-budget-analysis-2024-25,2,GSDP,gsdp,"6,73,107",2
+Punjab,2022-23,https://prsindia.org/budgets/states/punjab-budget-analysis-2024-25,3,Revenue Expenditure,revenue_expenditure,"1,13,661",2
+Punjab,2022-23,https://prsindia.org/budgets/states/punjab-budget-analysis-2024-25,3,Capital Outlay,capital_outlay,"6,667",2
+Punjab,2022-23,https://prsindia.org/budgets/states/punjab-budget-analysis-2024-25,6,State's Own Tax,own_tax_revenue,"42,243",2
+Punjab,2022-23,https://prsindia.org/budgets/states/punjab-budget-analysis-2024-25,6,State's Own Non-Tax,own_non_tax_revenue,"6,232",2
+Punjab,2022-23,https://prsindia.org/budgets/states/punjab-budget-analysis-2024-25,6,Share in Central Taxes,central_tax_share,"17,164",2
+Punjab,2022-23,https://prsindia.org/budgets/states/punjab-budget-analysis-2024-25,6,Grants-in-aid from Centre,central_grants,"21,977",2
+Punjab,2022-23,https://prsindia.org/budgets/states/punjab-budget-analysis-2024-25,6,Revenue Receipts,revenue_receipts,"87,616",2
+Punjab,2022-23,https://prsindia.org/budgets/states/punjab-budget-analysis-2024-25,8,State GST,sgst_actual,"18,128",2
+Punjab,2022-23,https://prsindia.org/budgets/states/punjab-budget-analysis-2024-25,12,1.  Revenue Receipts (a+b+c+d),revenue_receipts,"87,616",3
+Punjab,2022-23,https://prsindia.org/budgets/states/punjab-budget-analysis-2024-25,12,a.  Own Tax Revenue,own_tax_revenue,"42,243",3
+Punjab,2022-23,https://prsindia.org/budgets/states/punjab-budget-analysis-2024-25,12,b.  Own Non-Tax Revenue,own_non_tax_revenue,"6,232",3
+Punjab,2022-23,https://prsindia.org/budgets/states/punjab-budget-analysis-2024-25,12,c.  Share in central taxes,central_tax_share,"17,164",3
+Punjab,2022-23,https://prsindia.org/budgets/states/punjab-budget-analysis-2024-25,12,d.  Grants-in-aid from the Centre,central_grants,"21,977",3
+Punjab,2022-23,https://prsindia.org/budgets/states/punjab-budget-analysis-2024-25,12,4.  Revenue Expenditure,revenue_expenditure,"1,13,661",3
+Punjab,2022-23,https://prsindia.org/budgets/states/punjab-budget-analysis-2024-25,12,5.  Capital Outlay,capital_outlay,"6,667",3
+Punjab,2022-23,https://prsindia.org/budgets/states/punjab-budget-analysis-2024-25,12,Fiscal Deficit,fiscal_deficit,"33,930",3
+Punjab,2022-23,https://prsindia.org/budgets/states/punjab-budget-analysis-2024-25,12,GSDP,gsdp,"6,73,107",3
+Punjab,2022-23,https://prsindia.org/budgets/states/punjab-budget-analysis-2024-25,13,State GST,sgst_actual,"18,128",3
+Punjab,2022-23,https://prsindia.org/budgets/states/punjab-budget-analysis-2024-25,13,State GST,sgst_budget,"20,550",2

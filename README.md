@@ -1,5 +1,12 @@
 # FiscalLens India
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://fiscallens-india.streamlit.app/)
+
+[**Explore the Live Dashboard →**](https://fiscallens-india.streamlit.app/)
+
+---
+
+
 **How can a state's GST receipts grow and still fall short of budget?** FiscalLens India lets readers compare original estimates with actual receipts, explore transfers from the Union and draft questions for legislative research.
 
 **8 states · 5 financial years · 40 state-year records · 11 financial measures**
